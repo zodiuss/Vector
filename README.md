@@ -1,0 +1,1 @@
+**Modern, fast Minecraft launcher built in Electron**
