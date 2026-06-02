@@ -1,0 +1,15 @@
+{
+  "name": "vector",
+  "version": "1.0.0",
+  "description": "Modern, fast Minecraft launcher built in Electron",
+  "license": "ISC",
+  "author": "zodiuss",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "app": "electron ."
+  },
+  "dependencies": {
+    "electron": "^42.3.0"
+  }
+}
